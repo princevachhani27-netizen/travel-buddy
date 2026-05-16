@@ -1,0 +1,135 @@
+/* card
+.trip-card{
+  width:389px;
+  height:519px;
+  position:relative;
+  background:#fff;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.1);
+  overflow:hidden;
+  transition:.3s;
+}
+
+.trip-card:hover{
+  transform:translateY(-6px) scale(1.02);
+}
+
+.trip-img{
+  height:250px;
+  background-size:cover;
+  background-position:center;
+}
+
+.trip-body{ padding:16px; }
+
+.trip-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+}
+
+.trip-location{
+  position:absolute;
+  top:12px;
+  left:12px;
+  background:#fff;
+  padding:4px 10px;
+  border-radius:20px;
+} */
+
+
+/* card */
+.trip-card{
+  width:389px;
+  height:519px;
+  position:relative;
+  background:#fff;
+  border-radius:20px;
+  box-shadow:0 15px 35px rgba(0,0,0,0.08);
+  overflow:hidden;
+  transition: all .35s ease;
+}
+
+/* card hover */
+.trip-card:hover{
+  transform: translateY(-10px) scale(1.02);
+  box-shadow:0 30px 60px rgba(0,0,0,0.15);
+}
+
+/* image wrapper */
+.trip-img{
+  height:250px;
+  background-size:cover;
+  background-position:center;
+  transition: transform .6s ease;
+  position:relative;
+}
+
+/* image zoom */
+.trip-card:hover .trip-img{
+  transform: scale(1.12);
+}
+
+/* cinematic overlay */
+.trip-img::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(to top, rgba(0,0,0,0.35), transparent);
+  opacity:0;
+  transition:.4s;
+}
+
+.trip-card:hover .trip-img::after{
+  opacity:1;
+}
+
+/* body */
+.trip-body{
+  padding:16px;
+}
+
+/* footer */
+.trip-footer{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+}
+
+/* location badge glass */
+.trip-location{
+  position:absolute;
+  top:12px;
+  left:12px;
+  backdrop-filter: blur(10px);
+  background:rgba(255,255,255,0.85);
+  padding:5px 12px;
+  border-radius:20px;
+  font-weight:600;
+  font-size:13px;
+}
+
+/* button premium */
+.trip-btn{
+  background:#0F756D;
+  color:#fff;
+  padding:8px 18px;
+  border-radius:14px;
+  border:none;
+  cursor:pointer;
+  font-weight:600;
+  transition:.3s;
+}
+
+/* button hover */
+.trip-btn:hover{
+  transform: scale(1.08);
+  box-shadow:0 8px 18px rgba(15,117,109,0.4);
+}
+
+/* button click */
+.trip-btn:active{
+  transform: scale(.95);
+}

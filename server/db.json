@@ -1,0 +1,496 @@
+{
+  "users": [
+    {
+      "id": "6b33",
+      "name": "test",
+      "email": "test@gmail.com",
+      "password": "test123",
+      "bio": "papppakpksmknxjnjnnnx ",
+      "hobbies": [],
+      "createdAt": "2026-03-05T10:54:37.606Z"
+    },
+    {
+      "id": "e480",
+      "name": "prince patel",
+      "email": "prince@gmail.com",
+      "password": "123",
+      "bio": "i am dancer",
+      "hobbies": [
+        "Guitar",
+        "Singing",
+        "Yoga"
+      ],
+      "createdAt": "2026-03-11T03:28:57.408Z"
+    },
+    {
+      "id": "a21d",
+      "name": "prince",
+      "email": "prince1@gmail.com",
+      "password": "123",
+      "bio": "aaaaaa",
+      "hobbies": [],
+      "createdAt": "2026-03-11T09:30:57.322Z"
+    },
+    {
+      "id": "4db5",
+      "name": "prince vachhani1",
+      "email": "prince27@gmail.com",
+      "password": "prince27",
+      "bio": "good singing",
+      "hobbies": [],
+      "createdAt": "2026-03-11T09:56:52.051Z"
+    },
+    {
+      "id": "8ba7",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "password": "abc",
+      "bio": "",
+      "hobbies": [],
+      "createdAt": "2026-04-21T19:09:32.915Z"
+    },
+    {
+      "id": "2392",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "password": "abc",
+      "bio": "aaaaa",
+      "hobbies": [],
+      "createdAt": "2026-04-21T19:09:36.629Z"
+    }
+  ],
+  "trips": [
+    {
+      "id": "t3",
+      "title": "Rishikesh Solo Retreat",
+      "location": "Rishikesh",
+      "startLocation": "Haridwar Railway Station",
+      "date": "2026-03-28",
+      "price": 4999,
+      "totalSlots": 12,
+      "bookedSlots": 6,
+      "tripType": "Solo Friendly",
+      "difficulty": "Moderate",
+      "shortDescription": "Yoga, rafting and self discovery",
+      "description": "Reconnect with yourself in the spiritual heart of India through this deeply refreshing solo retreat. Wake up to the calming sound of the Ganges flowing past the Himalayan foothills as expert-led yoga sessions restore balance and clarity. Feel the thrill of white-water rafting, discover peaceful riverside cafes, and participate in guided meditation sessions designed to promote mindfulness and emotional wellbeing. Whether journaling by the river or attending the mesmerizing Ganga Aarti, this journey offers the perfect blend of adventure, healing, and self-discovery.",
+      "image": "https://images.pexels.com/photos/2474689/pexels-photo-2474689.jpeg",
+      "activities": [
+        "Yoga",
+        "Rafting",
+        "Meditation"
+      ],
+      "communityMix": {
+        "guitar": 1,
+        "singer": 2,
+        "photographer": 1
+      }
+    },
+    {
+      "id": "t4",
+      "title": "Jaipur Cultural Walk",
+      "location": "Jaipur",
+      "startLocation": "Jaipur Junction Railway Station",
+      "date": "2026-04-18",
+      "price": 3999,
+      "totalSlots": 15,
+      "bookedSlots": 9,
+      "tripType": "Cultural",
+      "difficulty": "Easy",
+      "shortDescription": "Forts, food and heritage markets",
+      "description": "Step into the royal past of the Pink City with an immersive cultural experience that blends heritage, cuisine, and local storytelling. Wander through magnificent forts, intricately carved palaces, and colorful bazaars guided by local experts who bring centuries of history to life. Taste authentic Rajasthani street food, explore hidden artisan markets, and capture stunning architectural moments throughout the city. From sunset views at historic landmarks to lively evening bazaars, this cultural walk offers a complete sensory journey through Jaipur’s regal charm.",
+      "image": "https://images.pexels.com/photos/3581368/pexels-photo-3581368.jpeg",
+      "activities": [
+        "City Tour",
+        "Food Walk",
+        "Shopping"
+      ],
+      "communityMix": {
+        "guitar": 2,
+        "singer": 2,
+        "photographer": 2
+      }
+    },
+    {
+      "id": "t5",
+      "title": "Kerala Wellness Retreat",
+      "location": "Kerala",
+      "startLocation": "Cochin International Airport",
+      "date": "2026-05-10",
+      "price": 8999,
+      "totalSlots": 10,
+      "bookedSlots": 4,
+      "tripType": "Wellness",
+      "difficulty": "Easy",
+      "shortDescription": "Ayurveda spa and backwater calm",
+      "description": "Escape into the lush greenery of Kerala for a wellness journey that nurtures both body and mind. Stay in a peaceful retreat surrounded by palm trees and serene backwaters where traditional Ayurveda therapies restore energy and vitality. Enjoy slow boat rides through tranquil canals, sunrise yoga sessions by nature, and nourishing local cuisine prepared with fresh organic ingredients. This retreat is designed to help you disconnect from stress, embrace mindful living, and experience the soothing rhythm of Kerala’s natural beauty.",
+      "image": "https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg",
+      "activities": [
+        "Ayurveda",
+        "Boat Ride",
+        "Yoga"
+      ],
+      "communityMix": {
+        "guitar": 1,
+        "singer": 1,
+        "photographer": 1
+      }
+    },
+    {
+      "id": "t6",
+      "title": "Ladakh Bike Expedition",
+      "location": "Ladakh",
+      "startLocation": "Leh Airport",
+      "date": "2026-06-02",
+      "price": 15999,
+      "totalSlots": 7,
+      "bookedSlots": 2,
+      "tripType": "Adventure",
+      "difficulty": "Hard",
+      "shortDescription": "High altitude biking adventure",
+      "description": "Embark on the ultimate high-altitude adventure across the dramatic landscapes of Ladakh. Ride through winding mountain passes, crystal-clear lakes, and remote valleys where every turn reveals breathtaking Himalayan views. Camp under star-filled skies, interact with local mountain communities, and capture unforgettable photography moments across rugged terrains. Designed for thrill seekers and explorers, this expedition combines adrenaline, scenic beauty, and a deep sense of accomplishment.",
+      "image": "https://images.pexels.com/photos/1586298/pexels-photo-1586298.jpeg",
+      "activities": [
+        "Bike Ride",
+        "Camping",
+        "Photography"
+      ],
+      "communityMix": {
+        "guitar": 0,
+        "singer": 0,
+        "photographer": 1
+      }
+    },
+    {
+      "id": "t7",
+      "title": "Udaipur Royal Tour",
+      "location": "Udaipur",
+      "startLocation": "Maharana Pratap Airport",
+      "date": "2026-04-25",
+      "price": 13999,
+      "totalSlots": 9,
+      "bookedSlots": 6,
+      "tripType": "Luxury",
+      "difficulty": "Easy",
+      "shortDescription": "Palace stay with lake sunset",
+      "description": "Discover the romance and elegance of Udaipur through an opulent royal experience. Stay in heritage palace accommodations overlooking tranquil lakes and enjoy guided tours of grand architectural marvels that reflect Rajasthan’s regal history. Savor a magical sunset boat ride across Lake Pichola followed by a candlelit fine-dining experience with panoramic palace views. With curated cultural experiences, royal hospitality, and serene surroundings, this journey perfectly captures the timeless charm of Udaipur.",
+      "image": "https://images.pexels.com/photos/3581916/pexels-photo-3581916.jpeg",
+      "activities": [
+        "Palace Tour",
+        "Boat Ride",
+        "Fine Dining"
+      ],
+      "communityMix": {
+        "guitar": 1,
+        "singer": 2,
+        "photographer": 1
+      }
+    },
+    {
+      "id": "t9",
+      "title": "Andaman Island Escape",
+      "location": "Andaman",
+      "startLocation": "Port Blair Airport",
+      "date": "2026-05-05",
+      "price": 18999,
+      "totalSlots": 8,
+      "bookedSlots": 5,
+      "tripType": "Luxury",
+      "difficulty": "Moderate",
+      "shortDescription": "Scuba diving island adventure",
+      "description": "Dive into a tropical paradise where turquoise waters, coral reefs, and white sandy beaches create the ultimate island getaway. Experience guided scuba diving adventures revealing vibrant marine life and crystal-clear underwater landscapes. Enjoy island-hopping excursions, peaceful beach relaxation, and unforgettable sunsets over the ocean horizon. Whether exploring hidden lagoons or simply unwinding in nature’s tranquility, this escape offers the perfect mix of adventure and serenity.",
+      "image": "https://images.pexels.com/photos/1659438/pexels-photo-1659438.jpeg",
+      "activities": [
+        "Scuba Diving",
+        "Island Tour",
+        "Beach Relax"
+      ],
+      "communityMix": {
+        "guitar": 1,
+        "singer": 1,
+        "photographer": 2
+      }
+    },
+    {
+      "id": "t10",
+      "title": "Kasol Backpacking Trip",
+      "location": "Kasol",
+      "startLocation": "Bhuntar Airport, Kullu",
+      "date": "2026-04-02",
+      "price": 3499,
+      "totalSlots": 14,
+      "bookedSlots": 10,
+      "tripType": "Adventure",
+      "difficulty": "Moderate",
+      "shortDescription": "Backpacking trek and cafe life",
+      "description": "Perfect for free-spirited travelers, this backpacking journey through Kasol blends scenic trekking, vibrant café culture, and mountain serenity. Walk through pine forests and riverside trails while discovering breathtaking viewpoints across Parvati Valley. Spend evenings café hopping, meeting fellow travelers, and enjoying bonfire nights under Himalayan skies. With budget-friendly comfort and unforgettable natural beauty, this trip captures the true essence of backpacker life.",
+      "image": "https://images.pexels.com/photos/572897/pexels-photo-572897.jpeg",
+      "activities": [
+        "Trek",
+        "Cafe Hop",
+        "Camping"
+      ],
+      "communityMix": {
+        "guitar": 2,
+        "singer": 2,
+        "photographer": 2
+      }
+    },
+    {
+      "id": "t11",
+      "title": "Spiti Valley Explorer",
+      "location": "Spiti Valley",
+      "startLocation": "Shimla ISBT Bus Stand",
+      "date": "2026-07-08",
+      "price": 13999,
+      "totalSlots": 7,
+      "bookedSlots": 3,
+      "tripType": "Adventure",
+      "difficulty": "Hard",
+      "shortDescription": "Remote valley road trip adventure",
+      "description": "Venture into one of India’s most remote and awe-inspiring regions where dramatic landscapes and ancient monasteries define the journey. Travel through high-altitude villages, interact with warm local communities, and witness centuries-old Buddhist culture. Camp beneath crystal-clear night skies, explore rugged terrains, and capture cinematic road-trip moments across barren mountains and deep valleys. This expedition is a dream for explorers seeking raw beauty, cultural depth, and unforgettable adventure.",
+      "image": "https://images.pexels.com/photos/2901209/pexels-photo-2901209.jpeg",
+      "activities": [
+        "Monastery Tour",
+        "Village Walk",
+        "Camping",
+        "Photography"
+      ],
+      "communityMix": {
+        "guitar": 0,
+        "singer": 1,
+        "photographer": 1
+      }
+    }
+  ],
+  "bookings": [],
+  "reviews": [],
+  "messages": [],
+  "notifications": [],
+  "tickets": [
+    {
+      "id": "c0f7",
+      "bookingId": "TB512356",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "prince",
+        "lastName": "vachhani",
+        "email": "prince@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-03-02"
+      },
+      "trip": {
+        "tripId": "t2",
+        "title": "Goa Luxury Escape",
+        "location": "Goa",
+        "date": "2026-04-05",
+        "price": 12999,
+        "difficulty": "Easy"
+      },
+      "meta": {
+        "bookedAt": "2026-03-02",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "3318",
+      "bookingId": "TB257919",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "test",
+        "lastName": "test2",
+        "email": "test@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-03-03"
+      },
+      "trip": {
+        "tripId": "t2",
+        "title": "Goa Luxury Escape",
+        "location": "Goa",
+        "date": "2026-04-05",
+        "price": 12999,
+        "difficulty": "Easy"
+      },
+      "meta": {
+        "bookedAt": "2026-03-05",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "2e76",
+      "bookingId": "TB822459",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "test",
+        "lastName": "test2",
+        "email": "test@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-03-02"
+      },
+      "trip": {
+        "tripId": "t2",
+        "title": "Goa Luxury Escape",
+        "location": "Goa",
+        "date": "2026-04-05",
+        "price": 12999,
+        "difficulty": "Easy"
+      },
+      "meta": {
+        "bookedAt": "2026-03-05",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "585c",
+      "bookingId": "TB221307",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "test",
+        "lastName": "test3",
+        "email": "test@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-03-02"
+      },
+      "trip": {
+        "tripId": "t2",
+        "title": "Goa Luxury Escape",
+        "location": "Goa",
+        "date": "2026-04-05",
+        "price": 12999,
+        "difficulty": "Easy"
+      },
+      "meta": {
+        "bookedAt": "2026-03-09",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "9ddc",
+      "bookingId": "TB352859",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "prince",
+        "lastName": "prince",
+        "email": "prince@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-03-06"
+      },
+      "trip": {
+        "tripId": "t2",
+        "title": "Goa Luxury Escape",
+        "location": "Goa",
+        "date": "2026-04-05",
+        "price": 12999,
+        "difficulty": "Easy"
+      },
+      "meta": {
+        "bookedAt": "2026-03-10",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "1ac6",
+      "bookingId": "TB359249",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "prince",
+        "lastName": "prince",
+        "email": "prince@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-03-09"
+      },
+      "trip": {
+        "tripId": "t4",
+        "title": "Jaipur Cultural Walk",
+        "location": "Jaipur",
+        "date": "2026-04-18",
+        "price": 3999,
+        "difficulty": "Easy"
+      },
+      "meta": {
+        "bookedAt": "2026-03-10",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "44c9",
+      "bookingId": "TB229695",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "prince",
+        "lastName": "prince",
+        "email": "prince@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-03-08"
+      },
+      "trip": {
+        "tripId": "t4",
+        "title": "Jaipur Cultural Walk",
+        "location": "Jaipur",
+        "date": "2026-04-18",
+        "price": 3999,
+        "difficulty": "Easy"
+      },
+      "meta": {
+        "bookedAt": "2026-03-10",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "67b0",
+      "bookingId": "TB666684",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "hhh",
+        "lastName": "bhh",
+        "email": "prince@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-04-24"
+      },
+      "trip": {
+        "tripId": "t3",
+        "title": "Rishikesh Solo Retreat",
+        "location": "Rishikesh",
+        "date": "2026-03-28",
+        "price": 4999,
+        "difficulty": "Moderate"
+      },
+      "meta": {
+        "bookedAt": "2026-04-21",
+        "qr": "QR_PLACEHOLDER"
+      }
+    },
+    {
+      "id": "1653",
+      "bookingId": "TB937207",
+      "status": "Confirmed",
+      "paymentStatus": "Paid",
+      "traveler": {
+        "firstName": "aabbcc",
+        "lastName": "ddeeff",
+        "email": "aabbcc@gmail.com",
+        "phone": "+911234567891",
+        "dob": "2026-04-24"
+      },
+      "trip": {
+        "tripId": "t3",
+        "title": "Rishikesh Solo Retreat",
+        "location": "Rishikesh",
+        "date": "2026-03-28",
+        "price": 4999,
+        "difficulty": "Moderate"
+      },
+      "meta": {
+        "bookedAt": "2026-04-21",
+        "qr": "QR_PLACEHOLDER"
+      }
+    }
+  ]
+}

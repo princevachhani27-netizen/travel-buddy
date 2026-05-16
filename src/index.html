@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TravelBuddy</title>
+    <link rel="stylesheet" href="output.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="w-full h-[80px]">
+      <nav
+        class="flex w-full h-[80px] fixed t-0 left-0 w-full h-[80px] bg-white shadow-lg z-50"
+      >
+        <div class="w-[33%] flex items-center gap-2 pl-5.5">
+          <img src="./assests/Container.png" alt="" class="h-[25px] w-[25px]" />
+          <h1 class="text-2xl">TravelBuddy</h1>
+        </div>
+        <div class="w-[33%] flex justify-center items-center">
+          <ul class="flex justify-evenly items-center gap-3 w-[80%]">
+            <li
+              class="font-semibold relative hover:text-[#0F756D] transition duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#0F756D] after:transition-all after:duration-300 hover:after:w-full"
+            >
+              <a href="#explore">Explore</a>
+            </li>
+            <li
+              class="font-semibold relative hover:text-[#0F756D] transition duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#0F756D] after:transition-all after:duration-300 hover:after:w-full"
+            >
+              <a href="#community">Community</a>
+            </li>
+            <li
+              class="font-semibold relative hover:text-[#0F756D] transition duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#0F756D] after:transition-all after:duration-300 hover:after:w-full"
+            >
+              <a href="#steps">How it Works</a>
+            </li>
+            <li
+              class="font-semibold relative hover:text-[#0F756D] transition duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#0F756D] after:transition-all after:duration-300 hover:after:w-full"
+            >
+              <a href="#safety">About Us</a>
+            </li>
+          </ul>
+        </div>
+        <div class="w-[33%] flex justify-end items-center gap-10 pr-5.5">
+          <button
+            class="relative font-semibold px-4 py-2 transition duration-300 hover:text-[#0F756D] after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-[#0F756D] after:transition-all after:duration-300 hover:after:w-full"
+            onclick="location.href = 'login.html'"
+          >
+            Log In
+          </button>
+
+          <button
+            class="bg-[#0F756D] border text-white px-6 py-2 rounded-2xl transition duration-300 hover:bg-[#0c5e58] hover:shadow-lg hover:scale-105 active:scale-95"
+            onclick="location.href = 'register.html'"
+          >
+            Join Now
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main
+      class="w-full h-[700px] flex justify-center items-center relative bg-[url('https://images.pexels.com/photos/1365425/pexels-photo-1365425.jpeg')] bg-cover bg-center"
+    >
+      <div
+        class="flex justify-evenly items-center flex-col border w-[60%] h-[60%] rounded-3xl px-30 py-7 bg-white/60 backdrop-blur-[2px] border border-white/30"
+      >
+        <h1 class="text-[55px] text-center font-semibold">
+          Travel Together,<br />
+          Not Alone
+        </h1>
+        <p class="text-center">
+          Join the world's most exclusive social travel community. Connect with
+          verified explorers and plan your next adventure together.
+        </p>
+        <div>
+          <button
+            class="bg-[#0F756D] text-white px-6 py-2 rounded-2xl mr-4 transition duration-300 hover:bg-[#0c5e58] hover:shadow-xl hover:scale-105 active:scale-95"
+            onclick="location.href = 'login.html'"
+          >
+            Start Your Journey
+          </button>
+          <button
+            class="bg-white text-[#0F756D] px-6 py-2 rounded-2xl transition duration-300 hover:bg-[#0F756D] hover:text-white hover:shadow-lg hover:scale-105 active:scale-95"
+            onclick="location.href = '#explore'"
+          >
+            View Trips
+          </button>
+        </div>
+      </div>
+      <div
+        class="shadow-2xl absolute w-[95%] h-[100px] bg-white rounded-3xl flex justify-evenly items-center bottom-[-60px]"
+      >
+        <ul class="flex justify-evenly items-center gap-10 w-full">
+          <li>
+            <h2 class="text-3xl text-center text-[#0F756D] font-bold">50K+</h2>
+            <p class="text-center text-[15px] font-semibold">GLOBAL EXPLORES</p>
+          </li>
+          <li>
+            <h2 class="text-3xl text-center text-[#0F756D] font-bold">120+</h2>
+            <p class="text-center text-[15px] font-semibold">COUNTRIES</p>
+          </li>
+          <li>
+            <h2 class="text-3xl text-center text-[#0F756D] font-bold">15K+</h2>
+            <p class="text-center text-[15px] font-semibold">TRIPS COMPLETED</p>
+          </li>
+          <li>
+            <h2 class="text-3xl text-center text-[#0F756D] font-bold">4.9/5</h2>
+            <p class="text-center text-[15px] font-semibold">MEMBER RATING</p>
+          </li>
+        </ul>
+      </div>
+    </main>
+    <div class="h-[100px] w-full" id="explore"></div>
+    <section class="w-full h-[700px]">
+      <div class="w-full h-[170px] flex justify-between items-center px-10">
+        <div class="flex flex-col justify-center items-start gap-3">
+          <p class="text-[20px] text-[#0F756D] font-bold">Curated Adventures</p>
+          <h2 class="text-5xl">Featured Trips</h2>
+        </div>
+        <div>
+          <button
+            class="h-[40px] w-[40px] border rounded-full transition duration-300 hover:bg-[#0F756D] hover:text-white hover:shadow-md active:scale-90 mr-3"
+          >
+            <i class="fa-solid fa-angle-left"></i>
+          </button>
+          <button
+            class="h-[40px] w-[40px] border rounded-full transition duration-300 hover:bg-[#0F756D] hover:text-white hover:shadow-md active:scale-90"
+          >
+            <i class="fa-solid fa-angle-right"></i>
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-evenly items-center" id="details">
+        <!-- trips from js -->
+      </div>
+    </section>
+
+    <section
+      class="w-full h-[650px] flex justify-center pt-5 items-center flex-col gap-5 bg-green-50"
+      id="steps"
+    >
+      <p class="text-[#0F756D] font-bold">Simplicity First</p>
+      <h1 class="text-5xl text-center">
+        Your Journey Starts in Three <br />
+        Simple Steps
+      </h1>
+      <div class="flex justify-evenly items-center w-full px-10">
+        <div
+          class="h-[254px] w-[400px] flex justify-center items-center flex-col gap-5 rounded-2xl px-6 py-6"
+        >
+          <div
+            class="h-[80px] w-[80px] rotate-10 shadow-2xl bg-[#0F756D] rounded-2xl flex justify-center items-center"
+          >
+            <i class="fa-solid fa-magnifying-glass text-white text-2xl"></i>
+          </div>
+          <h2 class="font-bold text-xl">Find Your Tribe</h2>
+          <p class="text-center">
+            Discover trips that match your bucket list and interests. Filter by
+            vibe, budget, and destination.
+          </p>
+        </div>
+        <div
+          class="h-[254px] w-[400px] flex justify-center items-center flex-col gap-5 rounded-2xl px-6 py-6"
+        >
+          <div
+            class="h-[80px] w-[80px] rotate-[-10deg] shadow-2xl bg-[#0F756D] rounded-2xl flex justify-center items-center"
+          >
+            <i class="fa-regular fa-envelope text-white text-2xl"></i>
+          </div>
+          <h2 class="font-bold text-xl">Match & Connect</h2>
+          <p class="text-center">
+            Chat with verified travelers, share plans, and get to know your
+            future travel buddies before you go.
+          </p>
+        </div>
+        <div
+          class="h-[254px] w-[400px] flex justify-center items-center flex-col gap-5 rounded-2xl px-6 py-6"
+        >
+          <div
+            class="h-[80px] w-[80px] rotate-10 shadow-2xl bg-[#0F756D] rounded-2xl flex justify-center items-center"
+          >
+            <i class="fa-solid fa-map-location-dot text-white text-2xl"></i>
+          </div>
+          <h2 class="font-bold text-xl">Explore Together</h2>
+          <p class="text-center">
+            Book your spot, pack your bags, and experience life-changing
+            adventures with your new global family.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="w-full h-[650px] pt-14" id="community">
+      <div class="w-[full] h-[40%] flex justify-between items-center px-10">
+        <div class="flex flex-col justify-center items-start gap-3 p-8">
+          <p class="text-[#0F756D] font-bold">The Community</p>
+          <h1 class="text-4xl">Meet Our Verified Guides</h1>
+          <p>
+            Learn from experienced travelers who lead unique local experiences
+            and <br />
+            group adventures.
+          </p>
+        </div>
+        <div class="p-8">
+          <button
+            class="py-2 px-6 bg-green-100 rounded-3xl font-bold text-[#0F756D] transition duration-300 hover:bg-[#0F756D] hover:text-white hover:shadow-lg hover:scale-105 active:scale-95"
+          >
+            Become a Guide
+          </button>
+        </div>
+      </div>
+      <div class="flex justify-evenly items-start">
+        <div
+          class="group w-[290px] h-[270px] shadow-2xl rounded-2xl flex justify-center items-center flex-col gap-3 px-6 py-6 transition-all duration-500 hover:-translate-y-4 hover:shadow-[0_20px_50px_rgba(15,117,109,0.25)] cursor-pointer"
+        >
+          <div
+            class="w-[100px] h-[100px] border-[5px] border-[#0F756D] rounded-full transition duration-500 group-hover:scale-110 group-hover:border-[#14b8a6]"
+          >
+            <img
+              src="https://static.vecteezy.com/system/resources/thumbnails/041/641/673/small/3d-character-people-close-up-portrait-smiling-nice-3d-avartar-or-icon-png.png"
+              class="w-[100px] h-[100px] rounded-full"
+              alt=""
+            />
+          </div>
+          <h2 class="text-[20px] font-bold">Rohit Sir</h2>
+          <p class="text-[#0F756D]">Photography Expert</p>
+          <div class="mt-2">
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >India</span
+            >
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >Landscape</span
+            >
+          </div>
+        </div>
+        <div
+          class="group w-[290px] h-[270px] shadow-2xl rounded-2xl flex justify-center items-center flex-col gap-3 px-6 py-6 transition-all duration-500 hover:-translate-y-4 hover:shadow-[0_20px_50px_rgba(15,117,109,0.25)] cursor-pointer"
+        >
+          <div
+            class="w-[100px] h-[100px] border-[5px] border-[#0F756D] rounded-full transition duration-500 group-hover:scale-110 group-hover:border-[#14b8a6]"
+          >
+            <img
+              src="https://static.vecteezy.com/system/resources/thumbnails/050/907/528/small/3d-rendered-cartoon-boy-wearing-a-blue-hoodie-png.png"
+              class="w-[100px] h-[100px] rounded-full"
+              alt=""
+            />
+          </div>
+          <h2 class="text-[20px] font-bold">Himanshu</h2>
+          <p class="text-[#0F756D]">Mountain Guide</p>
+          <div class="mt-2">
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >India</span
+            >
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >Trekking</span
+            >
+          </div>
+        </div>
+        <div
+          class="group w-[290px] h-[270px] shadow-2xl rounded-2xl flex justify-center items-center flex-col gap-3 px-6 py-6 transition-all duration-500 hover:-translate-y-4 hover:shadow-[0_20px_50px_rgba(15,117,109,0.25)] cursor-pointer"
+        >
+          <div
+            class="w-[100px] h-[100px] border-[5px] border-[#0F756D] rounded-full transition duration-500 group-hover:scale-110 group-hover:border-[#14b8a6]"
+          >
+            <img
+              src="https://img.freepik.com/premium-psd/3d-avatar-3d-cartoon-character-3d-cute-asian-woman-avatar-smiling-girl-png-illustration-website_532044-917.jpg?w=360"
+              class="w-[100px] h-[100px] rounded-full"
+              alt=""
+            />
+          </div>
+          <h2 class="text-[20px] font-bold">Rishika</h2>
+          <p class="text-[#0F756D]">Cultural Expert</p>
+          <div class="mt-2">
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >India</span
+            >
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >Art</span
+            >
+          </div>
+        </div>
+        <div
+          class="group w-[290px] h-[270px] shadow-2xl rounded-2xl flex justify-center items-center flex-col gap-3 px-6 py-6 transition-all duration-500 hover:-translate-y-4 hover:shadow-[0_20px_50px_rgba(15,117,109,0.25)] cursor-pointer"
+        >
+          <div
+            class="w-[100px] h-[100px] border-[5px] border-[#0F756D] rounded-full transition duration-500 group-hover:scale-110 group-hover:border-[#14b8a6]"
+          >
+            <img
+              src="https://static.vecteezy.com/system/resources/thumbnails/059/406/137/small/wonderful-minimalist-man-with-raised-eyebrow-authentic-png.png"
+              class="w-[100px] h-[100px] rounded-full"
+              alt=""
+            />
+          </div>
+          <h2 class="text-[20px] font-bold">Sneh</h2>
+          <p class="text-[#0F756D]">Culinary Guide</p>
+          <div class="mt-2">
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >India</span
+            >
+            <span
+              class="text-sm bg-green-100 py-1 px-3 rounded-2xl transition duration-300 group-hover:bg-[#0F756D] group-hover:text-white"
+              >Foodie</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="h-[60px]"></div>
+    <section class="w-full h-[500px] flex justify-center items-center">
+      <div
+        class="w-[95%] h-[100%] border rounded-3xl flex justify-center items-center flex-col gap-8 bg-[#0F756D] text-white"
+      >
+        <h1 class="text-5xl text-center">
+          Ready to find your next <br />
+          adventure?
+        </h1>
+        <p class="text-center">
+          Sign up for our newsletter to receive exclusive trip invites and
+          <br />
+          community updates.
+        </p>
+        <form action="" class="flex items-center gap-4">
+          <input
+            type="email"
+            name="email"
+            id="email"
+            placeholder="Enter your email address"
+            class="border border-gray-300 rounded-2xl px-4 pr-30 py-3 focus:outline-none focus:ring-2 focus:ring-grey-500"
+          />
+          <button
+            class="bg-white text-green-600 py-3 px-6 rounded-2xl transition duration-300 hover:text-white hover:bg-green-700 hover:shadow-lg hover:scale-105 active:scale-95"
+          >
+            Subscribe
+          </button>
+        </form>
+      </div>
+    </section>
+    <footer
+      class="w-full h-[500px] flex justify-center items-center flex-col gap-10 mt-8"
+      id="safety"
+    >
+      <div class="h-[210px] w-full flex justify-evenly items-center">
+        <div
+          class="w-[270px] h-[210px] flex flex-col justify-center items-start gap-3 px-6 py-6"
+        >
+          <div class="flex gap-2">
+            <img
+              src="./assests/Container.png"
+              class="w-[25px] h-[25px]"
+              alt=""
+            />
+            <h1 class="text-lg mb-3">TravelBuddy</h1>
+          </div>
+
+          <p class="text-gray-400">
+            Connecting like-minded souls across borders through curated
+            adventures and social group travel. Join the movement today.
+          </p>
+          <div class="flex justify-start w-full mt-4 gap-8 text-[#0F756D]">
+            <i class="fa-solid fa-earth-americas"></i>
+            <i class="fa-solid fa-compact-disc"></i>
+            <i class="fa-solid fa-clapperboard"></i>
+          </div>
+        </div>
+        <div
+          class="w-[270px] h-[210px] flex flex-col justify-center items-start gap-3 px-6 py-6"
+        >
+          <h1 class="text-lg mb-3">Company</h1>
+          <ul class="flex justify-evenly items-start flex-col gap-4">
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              About Us
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Careers
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Press
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Contact
+            </li>
+          </ul>
+        </div>
+        <div
+          class="w-[270px] h-[210px] flex flex-col justify-center items-start gap-3 px-6 py-6"
+        >
+          <h1 class="text-lg mb-3">Community</h1>
+          <ul class="flex justify-evenly items-start flex-col gap-4">
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Find Trips
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Meet Budies
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Guidelines
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Safety Center
+            </li>
+          </ul>
+        </div>
+        <div
+          class="w-[270px] h-[210px] flex flex-col justify-center items-start gap-3 px-6 py-6"
+        >
+          <h1 class="text-lg mb-3">Support</h1>
+          <ul class="flex justify-evenly items-start flex-col gap-4">
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Help Center
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Terms of Services
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              Privacy Policy
+            </li>
+            <li
+              class="text-gray-400 hover:text-[#0F756D] hover:translate-x-1 transition duration-300 cursor-pointer"
+            >
+              FAQ
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="w-full h-[120px] flex justify-center items-end">
+        <p class="text-gray-400">
+          © 2026 TravelBuddy Inc. All rights reserved. Made with love for
+          explorers.
+        </p>
+      </div>
+    </footer>
+    <script src="./../js/mainpage.js"></script>
+  </body>
+</html>
